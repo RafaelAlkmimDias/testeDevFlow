@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "strategist",
+      "type": "agent",
+      "label": "Strategist"
+    },
+    {
+      "id": "architect",
+      "type": "agent",
+      "label": "Architect"
+    },
+    {
+      "id": "builder",
+      "type": "agent",
+      "label": "Builder"
+    },
+    {
+      "id": "guardian",
+      "type": "agent",
+      "label": "Guardian"
+    },
+    {
+      "id": "chronicler",
+      "type": "agent",
+      "label": "Chronicler"
+    }
+  ],
+  "edges": [
+    {
+      "from": "strategist",
+      "to": "architect",
+      "type": "delegates"
+    },
+    {
+      "from": "architect",
+      "to": "builder",
+      "type": "delegates"
+    },
+    {
+      "from": "builder",
+      "to": "guardian",
+      "type": "delegates"
+    },
+    {
+      "from": "guardian",
+      "to": "chronicler",
+      "type": "delegates"
+    },
+    {
+      "from": "guardian",
+      "to": "builder",
+      "type": "rejects"
+    }
+  ]
+}

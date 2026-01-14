@@ -1,0 +1,17 @@
+{
+  "project": {
+    "name": "testeDevFlow",
+    "version": "0.1.0",
+    "phase": "initial"
+  },
+  "current_focus": {
+    "sprint": null,
+    "goals": [],
+    "active_stories": []
+  },
+  "recent_decisions": [],
+  "active_features": [],
+  "tech_stack": {},
+  "architecture_principles": [],
+  "critical_constraints": []
+}

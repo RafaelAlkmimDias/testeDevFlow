@@ -1,0 +1,36 @@
+# DevFlow Project Configuration
+# Generated automatically - customize as needed
+
+project:
+  name: "testeDevFlow"
+  version: "0.1.0"
+  phase: "initial"
+  description: ""
+
+agents:
+  - id: "strategist"
+    role: "planning"
+    active: true
+  - id: "architect"
+    role: "design"
+    active: true
+  - id: "builder"
+    role: "implementation"
+    active: true
+  - id: "guardian"
+    role: "quality"
+    active: true
+  - id: "chronicler"
+    role: "documentation"
+    active: true
+
+tech_stack:
+  core: []
+  tools:
+    - "Claude Code"
+    - "Git"
+
+workflow:
+  default_flow: "strategist -> architect -> builder -> guardian -> chronicler"
+
+created_at: "2026-01-14T17:46:41.920Z"

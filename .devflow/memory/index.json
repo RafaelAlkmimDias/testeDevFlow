@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "strategist": {
+      "last_active": null,
+      "tasks_completed": 0
+    },
+    "architect": {
+      "last_active": null,
+      "tasks_completed": 0
+    },
+    "builder": {
+      "last_active": null,
+      "tasks_completed": 0
+    },
+    "guardian": {
+      "last_active": null,
+      "tasks_completed": 0
+    },
+    "chronicler": {
+      "last_active": null,
+      "tasks_completed": 0
+    }
+  },
+  "adrs": {},
+  "stories": {},
+  "snapshots": {},
+  "tags": {}
+}
